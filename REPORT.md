@@ -1,8 +1,8 @@
-# Complete Resolution & Standalone Lean 4 Formalization of Conjecture 5 of Ladas, Lugo, and Palladino (2012)
+﻿# Complete Resolution & Standalone Lean 4 Formalization of Conjecture 5 of Ladas, Lugo, and Palladino (2012)
 
 ## 1. Exact Target Problem Statement
 
-**Source:** G. Ladas, G. Lugo, and F. J. Palladino, *Open problems and conjectures on rational systems in three dimensions*, *Sarajevo Journal of Mathematics*, Vol. 8 (21), No. 2 (2012), pp. 311–321, DOI `10.5644/SJM.08.2.11`, open-access page: `https://sjm.anubih.ba/index.php/sjm/article/view/267`.
+**Source:** G. Ladas, G. Lugo, and F. J. Palladino, *Open problems and conjectures on rational systems in three dimensions*, *Sarajevo Journal of Mathematics*, Vol. 8 (21), No. 2 (2012), pp. 311窶・21, DOI `10.5644/SJM.08.2.11`, open-access page: `https://sjm.anubih.ba/index.php/sjm/article/view/267`.
 
 **Conjecture 5 (p. 314):**
 
@@ -12,13 +12,13 @@
 >
 > assume $A \ge 0$, all other parameters positive ($\alpha > 0$, $\beta > 0$, $C > 0$), and nonnegative initial conditions ($`z_{-1} \ge 0, z_0 \ge 0`$) such that the denominators $`A + z_n + C z_{n-1}`$ are never zero. Show that every solution of (9) converges.
 
-This simultaneously resolves **Special Cases #68** ($A = 0$) and **#141** ($A > 0$) of M. R. S. Kulenović and G. Ladas, *Dynamics of Second Order Rational Difference Equations: With Open Problems and Conjectures* (Chapman & Hall/CRC, 2001).
+This simultaneously resolves **Special Cases #68** ($A = 0$) and **#141** ($A > 0$) of M. R. S. Kulenoviﾄ・and G. Ladas, *Dynamics of Second Order Rational Difference Equations: With Open Problems and Conjectures* (Chapman & Hall/CRC, 2001).
 
 ---
 
 ## 2. Literature Audit (Through December 2026)
 
-A systematic audit of all Open Problems and Conjectures in Ladas–Lugo–Palladino (2012) across published journals, arXiv, and Zenodo through December 2026 established:
+A systematic audit of all Open Problems and Conjectures in Ladas窶鏑ugo窶撤alladino (2012) across published journals, arXiv, and Zenodo through December 2026 established:
 
 | Item in LLP (2012) | Status (as of Dec 2026) | Notes |
 |---|---|---|
@@ -59,9 +59,9 @@ The parameter space splits exhaustively into three regimes:
 
 ---
 
-### 3.2 Case 1: $b \le d + 1$ (Global Möbius Contraction)
+### 3.2 Case 1: $b \le d + 1$ (Global Mﾃｶbius Contraction)
 
-Define the Cayley–Möbius transform $`w_n := \frac{u_n - 1}{u_n + 1} \in (-1, 1)`$. Using $a + b = d + 1 + c$, the exact step identity holds:
+Define the Cayley窶溺ﾃｶbius transform $`w_n := \frac{u_n - 1}{u_n + 1} \in (-1, 1)`$. Using $a + b = d + 1 + c$, the exact step identity holds:
 
 $$w_{n+2} = \frac{(b - 1)(u_{n+1} + 1) w_{n+1} - c(u_n + 1) w_n}{(a + d) + (b + 1) u_{n+1} + c u_n}.$$
 
@@ -119,16 +119,16 @@ $$L(x, y) := \frac{(1 + x)(1 + y)(x + y)}{x y} = 8 + \frac{(x - 1)^2}{x} + \frac
 ## 4. Lean 4 (`v4.36.0`) Formalization Summary
 
 - **Toolchain:** `leanprover/lean4:v4.36.0` (`lean-toolchain`).
-- **Standalone file:** `Conjecture5.lean` (7,457 lines, `Init`-only, zero external imports, zero Mathlib, zero custom axioms, zero metaprogramming/unsafe declarations).
+- **Standalone file:** `Conjecture5.lean` (7,532 lines, `Init`-only, zero external imports, zero Mathlib, zero custom axioms, zero metaprogramming/unsafe declarations).
 - **Main theorem:** `Conjecture5.conjecture5_ladas_lugo_palladino_2012`:
   ```lean
   theorem conjecture5_ladas_lugo_palladino_2012
-      {R : Type} [F : RealField R] {α β A C : R} {z : Nat → R}
-      (hα : 0 < α) (hβ : 0 < β) (hA : 0 ≤ A) (hC : 0 < C)
-      (hz0 : 0 ≤ z 0) (hz1 : 0 ≤ z 1)
-      (hden : ∀ n, A + z (n + 1) + C * z n ≠ 0)
-      (hrec : ∀ n, z (n + 2) = (α + β * z (n + 1)) / (A + z (n + 1) + C * z n)) :
-      ∃ L : R, 0 < L ∧ ∀ ε : R, 0 < ε → ∃ N : Nat, ∀ n : Nat, N ≤ n → absR (z n - L) < ε
+      {R : Type} [F : RealField R] {ﾎｱ ﾎｲ A C : R} {z : Nat 竊・R}
+      (hﾎｱ : 0 < ﾎｱ) (hﾎｲ : 0 < ﾎｲ) (hA : 0 竕､ A) (hC : 0 < C)
+      (hz0 : 0 竕､ z 0) (hz1 : 0 竕､ z 1)
+      (hden : 竏 n, A + z (n + 1) + C * z n 竕 0)
+      (hrec : 竏 n, z (n + 2) = (ﾎｱ + ﾎｲ * z (n + 1)) / (A + z (n + 1) + C * z n)) :
+      竏・L : R, 0 < L 竏ｧ 竏 ﾎｵ : R, 0 < ﾎｵ 竊・竏・N : Nat, 竏 n : Nat, N 竕､ n 竊・absR (z n - L) < ﾎｵ
   ```
 - **Axioms verified via `#print axioms`:** `[propext, Classical.choice, Quot.sound]` only.
 - **Verification script:** `verify_all.py` (Python standard library only) checks the toolchain, scans all deliverables for disallowed tokens/imports, compiles `Conjecture5.lean` with Lean 4 `v4.36.0`, checks `#print axioms`, and runs independent numerical verification across all three regimes.
