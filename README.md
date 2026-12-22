@@ -1,6 +1,6 @@
 ﻿# Global Convergence for Conjecture 5 of Ladas, Lugo, and Palladino (2012) (`FORM-20501`, Lean 4)
 
-[![Lean 4](https://img.shields.io/badge/Lean-v4.36.0-blue.svg)](https://lean-lang.org/)
+[![Lean 4](https://img.shields.io/badge/Lean-v4.36.0-blue.svg)](https://lean-lang.org/) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25543085.svg)](https://doi.org/10.5281/zenodo.25543085)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Init--only-brightgreen.svg)](Conjecture5.lean)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Unsolved Science PR #5002](https://img.shields.io/badge/Unsolved%20Science-PR%20%235002-purple.svg)](https://github.com/Okidoki9903/unsolved-science/pull/5002)
@@ -41,3 +41,9 @@ Over any Archimedean ordered field $R$ with square roots (`RealField R`, in part
 lean Conjecture5.lean
 python3 verify_all.py
 ```
+
+## Citation
+
+- **Version DOI (`v1.0.0`):** [10.5281/zenodo.25543085](https://doi.org/10.5281/zenodo.25543085)
+- **Concept DOI (all versions):** [10.5281/zenodo.25543084](https://doi.org/10.5281/zenodo.25543084)
+- **Zenodo Record:** https://zenodo.org/record/25543085

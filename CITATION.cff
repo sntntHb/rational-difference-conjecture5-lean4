@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Global Convergence for Conjecture 5 of Ladas, Lugo, and Palladino and Kulenović–Ladas Special Cases #68 and #141 (Lean 4)"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/rational-difference-conjecture5-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-23"
+doi: "10.5281/zenodo.25543085"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25543085"
+    description: "Zenodo archive for v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25543084"
+    description: "Zenodo concept DOI (all versions)"

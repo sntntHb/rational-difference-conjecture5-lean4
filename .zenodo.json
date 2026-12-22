@@ -1,0 +1,27 @@
+{
+  "title": "Global Convergence for Conjecture 5 of Ladas, Lugo, and Palladino and Kulenović–Ladas Special Cases #68 and #141 (Lean 4)",
+  "description": "<p>This work proves Conjecture 5 (p. 314) of G. Ladas, G. Lugo, and F. J. Palladino, <em>Open problems and conjectures on rational systems in three dimensions</em>, <em>Sarajevo Journal of Mathematics</em> 8(21), No. 2 (2012), pp. 311–321, DOI <code>10.5644/SJM.08.2.11</code> (<code>FORM-20501</code>), simultaneously resolving Special Cases #68 (A = 0) and #141 (A &gt; 0) of Kulenović and Ladas (2001). For z_(n+1) = (α + βzₙ) / (A + zₙ + Cz_(n−1)) with A ≥ 0, α, β, C &gt; 0, and nonnegative initial conditions with nonvanishing denominators, Conjecture 5 asks to show that every solution converges.</p><p>Over any Archimedean ordered field with square roots (<code>RealField R</code>, capturing ℝ), normalizing by the unique positive equilibrium z̄ &gt; 0 and shifting by two steps (a + b = d + 1 + c) partitions the parameter space exhaustively into three cases. Case 1 (b ≤ d + 1, <code>case1_converges</code>) follows from a global Cayley–Möbius contraction. Case 2 (b &gt; d + 1, a &gt; d, <code>case2_converges</code>) uses a parametric Lyness Lyapunov function V(x, y) = (x+r)(y+r)(s+x+y)/(xy), kernel-verified 2-step polynomial certificates (<code>check_2i</code>, 2,468-term <code>check_2ii</code>), and 3-block quantitative LaSalle telescoping. Case 3 (b &gt; d + 1, a ≤ d, <code>case3_converges</code>) uses the classic Lyness invariant L(x, y) = (1+x)(1+y)(x+y)/(xy) ≥ 8, same-side monotonicity, and kernel-verified crossing certificates (<code>check_3up</code>, <code>check_3dn</code>) to prove <code>Conjecture5.conjecture5_ladas_lugo_palladino_2012</code>.</p><p>Verified in <code>Conjecture5.lean</code> (7,532 lines), a standalone zero-import <code>Init</code>-only Lean 4 (v4.36.0) file using only <code>[propext, Classical.choice, Quot.sound]</code>, paired with <code>verify_all.py</code> (8 numerical tests plus live compilation and axiom audit). GitHub: https://github.com/sntntHb/rational-difference-conjecture5-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "rational difference equations",
+    "global convergence",
+    "Lyness Lyapunov function",
+    "discrete dynamical systems",
+    "Kulenovic-Ladas conjectures"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5644/SJM.08.2.11",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}
